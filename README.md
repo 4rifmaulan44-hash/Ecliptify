@@ -1,5 +1,7 @@
 # Ecliptify
 
+[![Lisensi MIT](https://img.shields.io/badge/license-MIT-28765B)](LICENSE)
+
 Ecliptify menampilkan nama paket dan kelas jendela Android yang sedang aktif di panel melayang. Gunakan saat menguji perpindahan layar tanpa bolak-balik ke terminal.
 
 <img src="docs/glass.png" width="320" alt="Tampilan Ecliptify 1.1 dengan pratinjau panel bening dan pengaturan ukuran teks">
@@ -48,3 +50,7 @@ Kunci debug dibuat lokal di `build/signing/`. Simpan kunci yang sama untuk mempe
 - [Crystal.java](src/Crystal.java) menggambar latar dan lapisan kaca.
 - [Konfigurasi layanan](res/xml/lens.xml) menentukan event yang diterima.
 - [package_apk.py](tools/package_apk.py) menggabungkan resource dan bytecode.
+
+## Lisensi
+
+Ecliptify menggunakan [Lisensi MIT](LICENSE). Sertakan pemberitahuan hak cipta dan teks lisensi saat membagikan salinan atau bagian substansial dari kode ini.
